@@ -90,7 +90,7 @@
                     android:id="@+id/tvGithubLink"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="https://github.com/2024289564-bit/SmartBillEstimator"
+                    android:text="https://github.com/2024289564-bit/SmartBillEstimator-ICT602"
                     android:textColor="@color/strawberry_accent"
                     android:textStyle="bold"
                     android:textSize="13sp"
